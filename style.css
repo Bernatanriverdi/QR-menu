@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Open+Sans&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f9f6f1;
+  font-family: 'Open Sans', sans-serif;
+  color: #2f2f2f;
+}
+
+.menu-container {
+  max-width: 700px;
+  margin: 40px auto;
+  background-color: #fffdf9;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+  border: 1px solid #e3dccc;
+}
+
+.menu-title {
+  font-family: 'Playfair Display', serif;
+  text-align: center;
+  font-size: 36px;
+  color: #5c3d28;
+  margin-bottom: 30px;
+}
+
+section {
+  margin-top: 30px;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  color: #4e3725;
+  border-bottom: 1px solid #ddd1b9;
+  padding-bottom: 6px;
+  margin-bottom: 15px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px dashed #e0d6c3;
+  font-size: 16px;
+}
+
+li span {
+  font-weight: bold;
+  color: #5e4329;
+}
